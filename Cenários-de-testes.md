@@ -6,9 +6,9 @@ Resultado esperado: Tela principal funcional e responsiva
 
 Resultado obtido:  Falha 
 
-1. Erro no dimensionamento de tela fazendo com que os botões [Cadastrar] e [Entrar] fiquem junto a barra de baixo do celular
-2. Imagem com baixa qualidade
-3. Falta de gradiente na imagem de fundo
+1. Erro no dimensionamento de tela fazendo com que os botões [Cadastrar] e [Entrar] fiquem junto a barra de baixo do celular.
+2. Imagem com baixa qualidade.
+3. Falta de gradiente na imagem de fundo.
  
 ![image](https://user-images.githubusercontent.com/53905944/183539187-49758cb4-d0d7-4675-a790-9ae4f6cc7f79.png)
 
@@ -18,11 +18,14 @@ Roteiro de teste:
 3)	Clicar no botão [cadastrar]
 4)	Adicionar um número de celular
 5)	Clicar no botão de enviar para receber o sms
+
 Resultado esperado: ao colocar o numero de telefone, receber o código por sms
+
 Resultado obtido: Falha.
-1-Falta de máscara (celular).
-2-Possível incluir letrar e caracteres especiais.
-3-Não recebimento do código de ativação.
+
+1. Falta de máscara (celular).
+2. Possível incluir letrar e caracteres especiais.
+3. Não recebimento do código de ativação.
   
 ![image](https://user-images.githubusercontent.com/53905944/183539257-55e125d1-f2ff-4839-9556-4627de161d71.png)
 ![image](https://user-images.githubusercontent.com/53905944/183539269-d4a228d5-158d-47ba-aa85-3d1b1f3acbd8.png)
