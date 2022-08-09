@@ -1,4 +1,4 @@
-1.	Cenário de teste: Tela principal
+# **1.	Cenário de teste: Tela principal**
 Roteiro de teste: 
 1)	Entrar no app
 Resultado esperado: Tela principal funcional e responsiva.
@@ -9,7 +9,7 @@ Resultado obtido:  Falha.
  
 ![image](https://user-images.githubusercontent.com/53905944/183539187-49758cb4-d0d7-4675-a790-9ae4f6cc7f79.png)
 
-2.	Cenário de teste: receber código sms
+**# 2.	Cenário de teste: receber código sms**
 Roteiro de teste: 
 2)	Entrar no app
 3)	Clicar no botão [cadastrar]
