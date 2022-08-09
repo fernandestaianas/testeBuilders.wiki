@@ -9,7 +9,7 @@ Resultado obtido:  Falha.
  
 ![image](https://user-images.githubusercontent.com/53905944/183539187-49758cb4-d0d7-4675-a790-9ae4f6cc7f79.png)
 
-**# 2.	Cenário de teste: receber código sms**
+### ** 2.	Cenário de teste: receber código sms**
 Roteiro de teste: 
 2)	Entrar no app
 3)	Clicar no botão [cadastrar]
@@ -25,7 +25,7 @@ Resultado obtido: Falha.
 ![image](https://user-images.githubusercontent.com/53905944/183539269-d4a228d5-158d-47ba-aa85-3d1b1f3acbd8.png)
 
 
-3.	Cenário de teste: utilizar código recebido no sms
+### ** 3.	Cenário de teste: utilizar código recebido no sms
 Roteiro de teste: 
 1)	Entrar no app
 2)	Clicar no botão [cadastrar]
@@ -36,7 +36,7 @@ Resultado obtido:  Falha.
 1-	Não há tela de código de ativação.
 
 
-4.	Cenário de teste: inserir código invalido 
+### ** 4.	Cenário de teste: inserir código invalido 
 Roteiro de teste:
 1)	Entrar no app
 2)	Clicar no botão [cadastrar]
@@ -48,7 +48,7 @@ Resultado esperado: visualizar mensagem de código inválido [Código inválido.
 Resultado obtido: Falha.
 1-	Não há tela de código de ativação.
 
-5.	Cenário de teste: receber código ao clicar em reenviar
+### ** 5.	Cenário de teste: receber código ao clicar em reenviar
 Roteiro de teste:
 1)	Entrar no app
 2)	Clicar no botão [cadastrar]
@@ -59,7 +59,7 @@ Resultado esperado: receber um sms com código de confirmação
 Resultado obtido: Falha.
 1-	Não há tela de código de ativação.
 
-6.	Cenário de teste:  mensagem de código invalido sumir em 6s
+### ** 6.	Cenário de teste:  mensagem de código invalido sumir em 6s
 Roteiro de teste: 
 1)	Entrar no app
 2)	Clicar no botão [cadastrar]
@@ -71,7 +71,7 @@ Resultado esperado: ao inserir um código invalido e visualizar a mensagem de er
 Resultado obtido: Falha.
 1-	Não há tela de código de ativação.
 
-7.	Cenário de teste: clicar na mensagem de código invalido
+### ** 7.	Cenário de teste: clicar na mensagem de código invalido
 Roteiro de teste:
 1)	Entrar no app
 2)	Clicar no botão [cadastrar]
@@ -83,7 +83,7 @@ Resultado esperado: ao clicar na mensagem de código invalido, mensagem desapare
 Resultado obtido: Falha.
 1-	Não há tela de código de ativação.
 
-8.	Cenário de teste: inserir números no Nome
+### ** 8.	Cenário de teste: inserir números no Nome
 Roteiro de teste:
 1)	Entrar no app
 2)	Clicar no botão [cadastrar]
@@ -97,7 +97,7 @@ Resultado obtido: Falha.
  
 ![image](https://user-images.githubusercontent.com/53905944/183539333-ac34ec1c-f373-4c16-a5c4-e3be4d336676.png)
 
-9.	Cenário de teste: inserir caracteres especiais no Nome
+### ** 9.	Cenário de teste: inserir caracteres especiais no Nome
 Roteiro de teste:
 1)	Entrar no app
 2)	Clicar no botão [cadastrar]
@@ -112,7 +112,7 @@ Resultado obtido: Falha.
 ![image](https://user-images.githubusercontent.com/53905944/183539376-99741e21-40dd-4155-8544-0940e60ddfc9.png)
 
 
-10.	Cenário de teste: inserir menos de 3 caracteres no campo [nome]
+### ** 10.	Cenário de teste: inserir menos de 3 caracteres no campo [nome]
 Roteiro de teste:
 1)	Entrar no app
 2)	Clicar no botão [cadastrar]
@@ -123,7 +123,7 @@ Roteiro de teste:
 Resultado esperado: não conseguir seguir para a próxima tela.
 Resultado obtido: Sucesso.
 
-11.	Cenário de teste: inserir somente uma palavra no campo [nome]
+### ** 11.	Cenário de teste: inserir somente uma palavra no campo [nome]
 Roteiro de teste:
 1)	Entrar no app
 2)	Clicar no botão [cadastrar]
@@ -134,7 +134,7 @@ Roteiro de teste:
 Resultado esperado: não conseguir seguir para a próxima tela.
 Resultado obtido:  Sucesso.
 
-12.	Cenário de teste: não compartilhar localização
+### ** 12.	Cenário de teste: não compartilhar localização
 Roteiro de teste:
 1)	Entrar no app
 2)	Clicar no botão [cadastrar]
@@ -147,7 +147,7 @@ Roteiro de teste:
 Resultado esperado: não conseguir visualizar as informações da tela principal
 Resultado obtido: Sucesso.
 
-13.	Cenário de teste: Visualizar tela principal com as informações corretas
+### ** 13.	Cenário de teste: Visualizar tela principal com as informações corretas
 Roteiro de teste:
 1)	Entrar no app
 2)	Clicar no botão [cadastrar]
@@ -165,7 +165,7 @@ Resultado obtido:  Falha.
 4-	Imagem de fundo diferente do escopo. 
  
 
-14.	Cenário de teste: alterar horário na tela principal
+### ** 14.	Cenário de teste: alterar horário na tela principal
 Roteiro de testes:
 1)	Entrar no app
 2)	Clicar no botão [cadastrar]
@@ -182,7 +182,7 @@ Resultado obtido: Falha.
 
 ![image](https://user-images.githubusercontent.com/53905944/183539419-be9710e7-90c7-4258-9f73-7b261edc698f.png)
 
-15.	Cenário de teste: alterar data na tela principal
+### ** 15.	Cenário de teste: alterar data na tela principal
 Roteiro de testes:
 1)	Entrar no app
 2)	Clicar no botão [cadastrar]
