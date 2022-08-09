@@ -1,4 +1,4 @@
-# **1.	Cenário de teste: Tela principal**
+### **1.	Cenário de teste: Tela principal**
 Roteiro de teste: 
 1)	Entrar no app
 Resultado esperado: Tela principal funcional e responsiva.
