@@ -1,8 +1,11 @@
 ### **1.	Cenário de teste: Tela principal**
 Roteiro de teste: 
-1)	Entrar no app
+1)	Entrar no app.
+
 Resultado esperado: Tela principal funcional e responsiva
+
 Resultado obtido:  Falha 
+
 1-Erro no dimensionamento de tela fazendo com que os botões [Cadastrar] e [Entrar] fiquem junto a barra de baixo do celular
 2-Imagem com baixa qualidade
 3-Falta de gradiente na imagem de fundo
